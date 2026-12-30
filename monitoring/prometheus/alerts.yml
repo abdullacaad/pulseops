@@ -1,0 +1,10 @@
+groups:
+  - name: pulseops
+    rules:
+      - alert: PulseOpsApiDown
+        expr: up{job="pulseops-api"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: PulseOps API is not answering scrapes
