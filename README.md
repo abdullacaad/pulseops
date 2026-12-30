@@ -1,6 +1,6 @@
 # PulseOps
 
-A cloud-native DevOps platform, built day by day in public with AI assistance.
+A cloud-native DevOps platform, built day by day with AI assistance.
 
 ## Stack
 
