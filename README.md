@@ -13,11 +13,11 @@ A cloud-native DevOps platform, built day by day with AI assistance.
 ## Progress
 
 - [x] Day 1 — FastAPI app, Dockerfile, Compose, tests (3 passing)
-- [ ] Day 2 — Structured JSON logging with request IDs, GitHub Actions CI
-- [ ] Day 3 — CD pipeline to GHCR
-- [ ] Day 4 — Terraform with LocalStack
-- [ ] Day 5 — Prometheus + Grafana monitoring
-- [ ] Day 6 — Docs, architecture diagram, final verification
+- [x] Step 2 — Structured JSON logging with request IDs, GitHub Actions CI (6 tests passing)
+- [x] Step 3 — CD pipeline to GHCR
+- [x] Step 4 — Terraform with LocalStack
+- [x] Step 5 — Prometheus + Grafana monitoring
+- [ ] Step 6 — Docs, architecture diagram, final verification
 
 ## Run locally
 
