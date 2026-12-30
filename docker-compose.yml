@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    image: pulseops-api:dev
+    ports:
+      - "8000:8000"
+    environment:
+      APP_VERSION: "0.1.0"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
